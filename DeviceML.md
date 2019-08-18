@@ -7,6 +7,7 @@ Information architecture for defining devices, generically.
 ### Netgear Arlo Pro Camera
 ```json
 {
+  "type": "camera",
   "company": {
     "name": "Netgear, Inc",
     "short_name": "Netgear",
@@ -38,6 +39,7 @@ Information architecture for defining devices, generically.
 ### Netgear Arlo Pro Camera Battery
 ```json
 {
+  "type": "battery",
   "company": {
     "name": "Netgear, Inc",
     "short_name": "Netgear",

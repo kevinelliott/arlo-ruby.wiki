@@ -4,7 +4,8 @@ Information architecture for defining devices, generically.
 
 ### Attributes
 
-|`type`|The type of device|battery, camera, phone 
+|---|---|---|
+|`type`|The type of device|battery, camera, phone|
 
 ## Examples
 

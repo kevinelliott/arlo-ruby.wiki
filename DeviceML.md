@@ -21,23 +21,16 @@ Information architecture for defining devices, generically.
 
   },
   "power": {
-    "consumption": {
-      "sources": [
-        {
-          "type": "battery",
-          "inputs": [
-            {
-              "voltage": "5v",
-              "amperage": "1.8a"
-            },
-            {
-              "voltage": "9v",
-              "amperage": "1.1a"
-            }
-          ]
-        }
-      ]
-    }
+    "sources": [
+      {
+        "voltage": "5v",
+        "amperage": "1.8a"
+      },
+      {
+        "voltage": "9v",
+        "amperage": "1.1a"
+      }
+    ]
   }
 }
 ```

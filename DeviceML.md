@@ -6,7 +6,7 @@ Information architecture for defining devices, generically.
 
 |---|---|---|
 |`type`|The type of device|battery, camera, phone|
-|---|---|---
+|---|---|---|
 
 ## Examples
 

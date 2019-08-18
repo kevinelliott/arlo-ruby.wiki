@@ -52,28 +52,20 @@ Information architecture for defining devices, generically.
   },
   "brand": "Arlo",
   "family": "Arlo Pro",
-  "model": "A-1",
+  "model": "VMA4400",
   "model_name": "Arlo Pro Camera Battery",
   "part_number": "308-10029-01",
   "capabilities": {
   },
   "power": {
-    "charging": {
-      "sources": [
-        {
-          "type": "battery",
-          "inputs": [
-            {
-              "voltage": "5v",
-              "amperage": "1.8a"
-            },
-            {
-              "voltage": "9v",
-              "amperage": "1.1a"
-            }
-          ]
-        }
-      ]
+    "capacity": "2440mah",
+    "input": {
+      "voltage": "8.4v",
+      "amperage": null
+    },
+    "output": {
+      "voltage": "7.2v",
+      "amperage": null
     }
   }
 }

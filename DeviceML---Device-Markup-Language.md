@@ -1,5 +1,3 @@
-# DeviceML - Device Markup Language
-
 Information architecture for defining devices, generically.
 
 ### Attributes

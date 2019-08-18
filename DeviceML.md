@@ -13,17 +13,23 @@ Information architecture for defining devices, generically.
   "family": "Arlo Pro",
   "model": "VMC4030",
   "model_name": "Arlo Pro Camera",
+  "part_number": "",
   "capabilities": {
 
   },
   "consumption": {
     "power": {
       "battery": {
-        "capacity": "2440mAh",
-        "voltages": {
-          "input": "8.4v",
-          "output": "7.2v"
-        }
+        "input": [
+          {
+            "voltage": "5v",
+            "amperage": "1.8a"
+          },
+          {
+            "voltage": "9v",
+            "amperage": "1.1a"
+          }
+        ]
       }
     }
   }

@@ -11,7 +11,7 @@ Information architecture for defining devices, generically.
   },
   "brand": "Arlo",
   "family": "Arlo Pro",
-  "model": 'VMC4030",
+  "model": "VMC4030",
   "model_name": "Arlo Pro Camera",
   "capabilities": {
 

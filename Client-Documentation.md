@@ -4,7 +4,8 @@ How to use the `arlo-ruby` client library.
 
 | Method | Arguments | Description |
 | ------ | --------- | ----------- |
-| update_password | `current_password` (String), `new_password` (String) | Change password for current user |
+| **update_password** | `current_password` (String), `new_password` (String) | Change password for current user |
+| **update_profile** | `first_name` (String), `last_name` (String) | Change user profile |
 
 ### Basestation
 

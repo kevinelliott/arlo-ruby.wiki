@@ -15,6 +15,17 @@ Information architecture for defining devices, generically.
   "model_name": "Arlo Pro Camera",
   "capabilities": {
 
+  },
+  "consumption": {
+    "power": {
+      "battery": {
+        "capacity": "2440mAh",
+        "voltages": {
+          "input": "8.4v",
+          "output": "7.2v"
+        }
+      }
+    }
   }
 }
 ```

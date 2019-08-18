@@ -2,6 +2,9 @@
 
 Information architecture for defining devices, generically.
 
+## Examples
+
+### Netgear Arlo Pro Camera
 ```json
 {
   "company": {

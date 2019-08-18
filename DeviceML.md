@@ -8,6 +8,14 @@ Information architecture for defining devices, generically.
 | --- | --- | --- |
 | `type` | The type of device | battery, camera, phone |
 | `company` | Company that produces the device | |
+| `brand` | Brand name | |
+| `family` | Product family | |
+| `model` | Model number | |
+| `model_name` | Model name | |
+| `part_number` | Part number | |
+| `capabilities` | Capabilities of the device | |
+| `power` | Power consumption and charging | |
+
 
 ## Examples
 

@@ -7,7 +7,7 @@ Information architecture for defining devices, generically.
 | Attribute | Description | Valid values |
 | --- | --- | --- |
 | `type` | The type of device | battery, camera, phone |
-| --- | --- | --- |
+| `company` | Company that produces the device | |
 
 ## Examples
 
